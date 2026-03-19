@@ -1,4 +1,4 @@
-package edu.ifsp.loja.controladores;
+package edu.ifsp.loja.controllers;
 
 import java.io.IOException;
 import java.io.PrintWriter;
